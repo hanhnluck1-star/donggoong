@@ -1,0 +1,6 @@
+{
+  "name": "동궁: The Blood Moon Palace",
+  "description": "동궁 (The Blood Moon Palace) 공식 웹사이트 및 제국 영토, 군사, 자원 통치 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
